@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__Desktop_Commander__get_file_info",
+      "mcp__Desktop_Commander__read_file",
+      "Bash(test -d .git)"
+    ]
+  }
+}
